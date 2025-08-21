@@ -577,6 +577,8 @@
         title: ModernBert
       - local: model_doc/modernbert-decoder
         title: ModernBERTDecoder
+      - local: model_doc/moelora
+        title: MoELoRA
       - local: model_doc/mpnet
         title: MPNet
       - local: model_doc/mpt
